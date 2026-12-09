@@ -1,0 +1,1679 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hương Cảng Dạ Khúc 1991 — Cẩm Nang Người Chơi | Open World Roleplay</title>
+  <meta name="description" content="Cẩm nang thế giới mở thuần tự sự Hương Cảng Dạ Khúc 1991 (Hồng Kông thập niên 90): Bối cảnh 6 khu vực, 4 thế lực & 10 NPC, xem trước Thông Báo Hệ Thống HTML trên Google AI Studio, trình tạo hồ sơ Sandbox và Prompt Chuyển Sinh.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <style>
+    /* Hương Cảng Dạ Khúc 1991 — Neon Noir HK 90s Design System */
+    :root {
+      --bg: #090B10;
+      --bg-elevated: #111520;
+      --surface: #151A28;
+      --surface-hover: #1C2336;
+      --ink: #F1F5F9;
+      --ink-muted: #CBD5E1;
+      --ink-subtle: #94A3B8;
+      --crimson: #F43F5E;
+      --crimson-deep: #BE123C;
+      --crimson-soft: rgba(244, 63, 94, 0.14);
+      --jade: #14B8A6;
+      --jade-bright: #2DD4BF;
+      --jade-soft: rgba(20, 184, 166, 0.14);
+      --amber: #F59E0B;
+      --amber-soft: rgba(245, 158, 11, 0.14);
+      --border: #242C40;
+      --border-strong: #334155;
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+      --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.42);
+      --shadow-glow-crimson: 0 0 24px rgba(244, 63, 94, 0.22);
+      --shadow-glow-jade: 0 0 24px rgba(20, 184, 166, 0.2);
+      --font-serif: 'Playfair Display', 'Cambria', 'Times New Roman', serif;
+      --font-sans: 'Be Vietnam Pro', 'Segoe UI', 'Roboto', 'Noto Sans', sans-serif;
+      --font-mono: 'JetBrains Mono', 'Consolas', 'Courier New', monospace;
+      --max-w: 1140px;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(circle at 14% 0%, rgba(244, 63, 94, 0.12), transparent 38%),
+        radial-gradient(circle at 86% 12%, rgba(20, 184, 166, 0.11), transparent 40%),
+        radial-gradient(circle at 50% 95%, rgba(245, 158, 11, 0.06), transparent 45%);
+      color: var(--ink);
+      line-height: 1.68;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: var(--jade-bright); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    :focus-visible {
+      outline: 2px solid var(--amber);
+      outline-offset: 3px;
+      border-radius: 6px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 12px;
+      background: var(--crimson);
+      color: #fff;
+      padding: 10px 16px;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      z-index: 1000;
+    }
+    .skip-link:focus { left: 16px; }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header & Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(9, 11, 16, 0.86);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .topbar-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 64px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--ink);
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      text-decoration: none;
+    }
+    .brand:hover { text-decoration: none; }
+
+    .brand-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 8px;
+      border-radius: 6px;
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid rgba(244, 63, 94, 0.45);
+      box-shadow: var(--shadow-glow-crimson);
+    }
+
+    .brand-title {
+      font-family: var(--font-serif);
+      font-size: 18px;
+      color: var(--ink);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      color: var(--ink-muted);
+      font-size: 14px;
+      font-weight: 500;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      transition: background 180ms ease, color 180ms ease;
+    }
+
+    .nav-links a:hover {
+      background: var(--surface);
+      color: var(--ink);
+      text-decoration: none;
+    }
+
+    .nav-toggle {
+      display: none;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--ink);
+      border-radius: var(--radius-sm);
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 48px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+      gap: 32px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: var(--jade-bright);
+      background: var(--jade-soft);
+      border: 1px solid rgba(20, 184, 166, 0.35);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: var(--font-serif);
+      font-size: clamp(32px, 4.8vw, 52px);
+      line-height: 1.15;
+      margin: 0 0 16px;
+      color: #FFFFFF;
+      letter-spacing: -0.01em;
+    }
+
+    h1 .accent-neon {
+      color: var(--crimson);
+      text-shadow: 0 0 28px rgba(244, 63, 94, 0.35);
+    }
+
+    .hero-lead {
+      font-size: 17px;
+      color: var(--ink-muted);
+      margin: 0 0 24px;
+      max-width: 620px;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .meta-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--ink-muted);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 999px;
+    }
+
+    .meta-pill svg { color: var(--amber); flex-shrink: 0; }
+
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 11px 20px;
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 160ms ease, background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+      text-decoration: none;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn:active { transform: translateY(0); }
+
+    .btn-primary {
+      background: var(--crimson);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-glow-crimson);
+    }
+    .btn-primary:hover { background: #E11D48; }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border-color: var(--border-strong);
+    }
+    .btn-secondary:hover {
+      background: var(--surface-hover);
+      border-color: var(--jade);
+    }
+
+    .btn-jade {
+      background: var(--jade-soft);
+      color: var(--jade-bright);
+      border-color: rgba(20, 184, 166, 0.45);
+    }
+    .btn-jade:hover { background: rgba(20, 184, 166, 0.24); }
+
+    /* Neon Signboard Card in Hero */
+    .signboard-card {
+      position: relative;
+      background: linear-gradient(155deg, #161C2C 0%, #0E121B 100%);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 24px;
+      box-shadow: var(--shadow-card);
+      overflow: hidden;
+    }
+
+    .signboard-card::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--crimson), var(--amber), var(--jade));
+    }
+
+    .signboard-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--ink-subtle);
+    }
+
+    .signboard-live {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--jade-bright);
+    }
+
+    .live-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--jade-bright);
+      box-shadow: 0 0 10px var(--jade-bright);
+    }
+
+    .signboard-quote {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 19px;
+      line-height: 1.5;
+      color: #FFFFFF;
+      margin: 0 0 18px;
+    }
+
+    .signboard-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      padding-top: 16px;
+      border-top: 1px dashed var(--border-strong);
+    }
+
+    .stat-box {
+      background: rgba(9, 11, 16, 0.55);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 10px;
+      text-align: center;
+    }
+
+    .stat-num {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--amber);
+    }
+
+    .stat-lbl {
+      font-size: 12px;
+      color: var(--ink-subtle);
+    }
+
+    /* Sections */
+    section {
+      padding: 56px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-head {
+      margin-bottom: 28px;
+    }
+
+    .section-kicker {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: var(--crimson);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: var(--font-serif);
+      font-size: clamp(24px, 3vw, 34px);
+      margin: 0 0 10px;
+      color: #FFFFFF;
+    }
+
+    .section-desc {
+      color: var(--ink-muted);
+      margin: 0;
+      max-width: 720px;
+    }
+
+    /* Cards & Grids */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-card);
+      transition: border-color 180ms ease, transform 180ms ease;
+    }
+
+    .card:hover {
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .card-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+      background: var(--crimson-soft);
+      color: var(--crimson);
+      border: 1px solid rgba(244, 63, 94, 0.3);
+    }
+
+    .card-icon.jade {
+      background: var(--jade-soft);
+      color: var(--jade-bright);
+      border-color: rgba(20, 184, 166, 0.3);
+    }
+
+    .card-icon.amber {
+      background: var(--amber-soft);
+      color: var(--amber);
+      border-color: rgba(245, 158, 11, 0.3);
+    }
+
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      color: #FFFFFF;
+    }
+
+    .card p {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+    }
+
+    /* Narrative Meters */
+    .meter-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 20px;
+    }
+
+    .meter-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .meter-title strong { font-size: 16px; color: #FFFFFF; }
+    .meter-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--amber);
+      border: 1px solid var(--border-strong);
+    }
+
+    .meter-steps {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+
+    .meter-steps li {
+      font-size: 13.5px;
+      color: var(--ink-muted);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+    }
+
+    .step-idx {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      width: 22px;
+      height: 22px;
+      border-radius: 6px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--surface);
+      color: var(--jade-bright);
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    /* District Cards */
+    .district-card {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .district-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .district-en {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      color: var(--ink-subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    .tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      color: var(--ink-muted);
+      background: var(--bg-elevated);
+    }
+    .tag.crimson { color: #FDA4AF; border-color: rgba(244, 63, 94, 0.45); background: var(--crimson-soft); }
+    .tag.jade { color: #5EEAD4; border-color: rgba(20, 184, 166, 0.45); background: var(--jade-soft); }
+    .tag.amber { color: #FCD34D; border-color: rgba(245, 158, 11, 0.45); background: var(--amber-soft); }
+
+    .district-control {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      font-size: 13px;
+      color: var(--ink-subtle);
+    }
+
+    /* Filter Tabs */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .filter-btn {
+      min-height: 40px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-muted);
+      font-family: var(--font-sans);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+    }
+
+    .filter-btn:hover {
+      background: var(--surface-hover);
+      color: var(--ink);
+    }
+
+    .filter-btn.active {
+      background: var(--crimson);
+      border-color: var(--crimson);
+      color: #FFFFFF;
+      box-shadow: var(--shadow-glow-crimson);
+    }
+
+    .npc-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .npc-card[hidden] { display: none; }
+
+    .npc-meta {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      color: var(--amber);
+    }
+
+    /* AI Studio HTML Toast Preview */
+    .preview-shell {
+      background: #07090D;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      margin-bottom: 26px;
+    }
+
+    .preview-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+
+    .preview-pane[hidden] { display: none; }
+
+    /* Scoped AI Studio Toast Replica */
+    .hk-toast {
+      max-width: 600px;
+      margin: 6px auto;
+      background: #131722;
+      border: 1px solid #262D3D;
+      border-left: 4px solid #F43F5E;
+      border-radius: 8px;
+      padding: 16px 18px;
+      color: #F1F5F9;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+    .hk-toast.jade-accent { border-left-color: #14B8A6; }
+    .hk-toast.amber-accent { border-left-color: #F59E0B; }
+
+    .hk-toast-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+      flex-wrap: wrap;
+    }
+    .hk-toast-tag {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+      color: #F43F5E;
+    }
+    .hk-toast.jade-accent .hk-toast-tag { color: #2DD4BF; }
+    .hk-toast.amber-accent .hk-toast-tag { color: #F59E0B; }
+
+    .hk-toast-pill {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: #1E293B;
+      color: #2DD4BF;
+      border: 1px solid #14B8A6;
+    }
+    .hk-toast-title {
+      font-family: var(--font-serif);
+      font-size: 19px;
+      font-weight: 700;
+      color: #F8FAFC;
+      margin: 0 0 6px;
+    }
+    .hk-toast-body {
+      font-size: 14px;
+      line-height: 1.6;
+      color: #CBD5E1;
+      margin: 0;
+    }
+    .hk-toast-foot {
+      margin-top: 12px;
+      padding-top: 8px;
+      border-top: 1px dashed #262D3D;
+      font-size: 12px;
+      color: #94A3B8;
+      display: flex;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    /* Command Table */
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14.5px;
+    }
+
+    th, td {
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    th {
+      background: var(--bg-elevated);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--ink-subtle);
+    }
+
+    tr:last-child td { border-bottom: none; }
+
+    code {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      background: rgba(20, 184, 166, 0.14);
+      color: var(--jade-bright);
+      padding: 2px 7px;
+      border-radius: 5px;
+      border: 1px solid rgba(20, 184, 166, 0.28);
+    }
+
+    /* Character Builder & Copy Boxes */
+    .builder-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+      gap: 22px;
+      align-items: start;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      margin-bottom: 6px;
+    }
+
+    input[type="text"], select, textarea {
+      width: 100%;
+      background: var(--bg-elevated);
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 14.5px;
+      padding: 10px 12px;
+      transition: border-color 160ms ease;
+    }
+
+    input[type="text"]:focus, select:focus, textarea:focus {
+      outline: none;
+      border-color: var(--jade);
+      box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.18);
+    }
+
+    .prompt-box {
+      background: #07090D;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.62;
+      color: #E2E8F0;
+      white-space: pre-wrap;
+      word-break: break-word;
+      max-height: 360px;
+      overflow-y: auto;
+      margin: 0 0 14px;
+    }
+
+    .system-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      flex-wrap: wrap;
+      background: linear-gradient(135deg, rgba(244, 63, 94, 0.12), rgba(20, 184, 166, 0.1));
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      margin-bottom: 24px;
+    }
+
+    /* Toast Notification for Copy Feedback */
+    .copy-toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 999;
+      background: #131722;
+      color: #FFFFFF;
+      border: 1px solid var(--jade);
+      border-left: 4px solid var(--jade-bright);
+      border-radius: var(--radius-sm);
+      padding: 12px 16px;
+      font-size: 14px;
+      font-weight: 500;
+      box-shadow: var(--shadow-card);
+      opacity: 0;
+      transform: translateY(12px);
+      pointer-events: none;
+      transition: opacity 200ms ease, transform 200ms ease;
+    }
+    .copy-toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      padding: 36px 0 48px;
+      color: var(--ink-subtle);
+      font-size: 13.5px;
+      text-align: center;
+    }
+
+    @media (max-width: 960px) {
+      .hero-grid, .builder-grid, .grid-3 { grid-template-columns: 1fr; }
+      .grid-2 { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 760px) {
+      .nav-toggle { display: inline-flex; }
+      .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        padding-bottom: 14px;
+      }
+      .nav-links.open { display: flex; }
+      .topbar-inner { flex-wrap: wrap; }
+      .hero { padding: 40px 0 36px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Bỏ qua điều hướng</a>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="Hương Cảng Dạ Khúc 1991 - Trang chủ">
+        <span class="brand-badge">HK · 1991</span>
+        <span class="brand-title">Hương Cảng Dạ Khúc</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Mở menu điều hướng">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <nav class="nav-links" id="mainNav" aria-label="Điều hướng chính">
+        <a href="#boi-canh">Bối Cảnh</a>
+        <a href="#khu-vuc">6 Khu Vực</a>
+        <a href="#the-luc">4 Thế Lực</a>
+        <a href="#huong-dan">Cách Chơi &amp; Lệnh</a>
+        <a href="#tao-ho-so">Tạo Hồ Sơ</a>
+        <a href="#chuyen-sinh">Chuyển Sinh</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Hồng Kông · Tháng 10 Năm 1991
+          </div>
+          <h1>Hương Cảng Dạ Khúc <span class="accent-neon">1991</span></h1>
+          <p class="hero-lead">
+            Thế giới nhập vai <strong>Open World 100% thuần tự sự</strong> lấy bối cảnh Cửu Long đèn đỏ thập niên 90. Không HP, không tung xúc xắc — chỉ có ánh đèn neon Vượng Giác, tiếng máy nhắn tin Pager dưới mưa đêm, những màn đấu trí giữa Hội Tam Hoàng – Cảnh sát O-Ký – ICAC và quyền tự do tuyệt đối để bạn viết nên câu chuyện của riêng mình.
+          </p>
+          <div class="pill-row">
+            <span class="meta-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/></svg>
+              Sandbox Mở Hoàn Toàn
+            </span>
+            <span class="meta-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h6"/></svg>
+              HTML Toast Google AI Studio
+            </span>
+            <span class="meta-pill">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              Tường Lửa Nhận Thức IC/OOC
+            </span>
+          </div>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#tao-ho-so">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+              Tạo Hồ Sơ &amp; Bắt Đầu Chơi
+            </a>
+            <a class="btn btn-secondary" href="#khu-vuc">Khám Phá 6 Khu Vực</a>
+          </div>
+        </div>
+
+        <aside class="signboard-card" aria-label="Tóm tắt không khí thế giới">
+          <div class="signboard-header">
+            <span>CỬU LONG · ĐƯỜNG NATHAN</span>
+            <span class="signboard-live"><span class="live-dot" aria-hidden="true"></span>22:15 · MƯA ĐÊM</span>
+          </div>
+          <p class="signboard-quote">
+            “Ở Hồng Kông năm 91, người ta không hỏi ngày mai 1997 sẽ ra sao. Người ta chỉ hỏi tô mì bò tối nay còn nóng không, và ai vừa nhắn vào máy Pager lúc nửa đêm.”
+          </p>
+          <div class="signboard-stats">
+            <div class="stat-box">
+              <span class="stat-num">6</span>
+              <span class="stat-lbl">Khu Vực OW</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">4</span>
+              <span class="stat-lbl">Thế Lực Lớn</span>
+            </div>
+            <div class="stat-box">
+              <span class="stat-num">10</span>
+              <span class="stat-lbl">NPC Độc Lập</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- BỐI CẢNH & 3 THANH TỰ SỰ -->
+    <section id="boi-canh">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">01 · Bối Cảnh &amp; Luật Phố Thị</div>
+          <h2>Nhịp Đập Hồng Kông Tháng 10/1991</h2>
+          <p class="section-desc">
+            Sáu năm trước lễ trao trả 1997 và hai năm trước khi Cửu Long Thành Trại bị phá dỡ. Thế giới vận hành 24/24 bằng logic đời thực thập niên 90 — không smartphone, không Internet, mọi cuộc hẹn đi qua máy nhắn tin và bốt điện thoại xu 1 HKD.
+          </p>
+        </div>
+
+        <div class="grid-3" style="margin-bottom: 24px;">
+          <article class="card">
+            <div class="card-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M8 10h8M8 14h4"/></svg>
+            </div>
+            <h3>Máy Nhắn Tin (Pager) &amp; Bốt Xu</h3>
+            <p>Muốn tìm ai, bạn gọi tổng đài nhắn mã số vào máy Pager rồi chờ họ ra bốt điện thoại công cộng gọi lại. Chỉ giới đại gia hoặc đại ca lớn mới sở hữu điện thoại di động “cục gạch”.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon jade">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M14.5 9a2.5 2.5 0 0 0-5 0c0 2 5 2 5 4.5a2.5 2.5 0 0 1-5 0M12 6v12"/></svg>
+            </div>
+            <h3>Tiền Tệ &amp; Đời Sống Phố Thị</h3>
+            <p>Một tô mì bò sa tế và ly trà sữa đá ở Trà Lầu Vĩnh Phát khoảng 20–25 HKD; phòng trọ cũ ở Vượng Giác tốn 1.500–2.500 HKD/tháng. Tiền mặt luôn nói chuyện nhanh hơn lời hứa.</p>
+          </article>
+          <article class="card">
+            <div class="card-icon amber">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v18M3 12h18"/></svg>
+            </div>
+            <h3>4 Tông Phim Đổi Linh Hoạt</h3>
+            <p>Gõ <code>/tone</code> bất kỳ lúc nào để chuyển giữa <em>Cân bằng</em>, <em>Giang hồ</em>, <em>Đời thường</em>, <em>Điện ảnh</em> (chất Vương Gia Vệ) hoặc <em>Hài bụi</em> (chất phim hài HK xưa).</p>
+          </article>
+        </div>
+
+        <div class="grid-3">
+          <div class="meter-card">
+            <div class="meter-title">
+              <strong>Thanh Danh Giang Hồ</strong>
+              <span class="meter-badge">5 Nấc Tự Sự</span>
+            </div>
+            <ol class="meter-steps">
+              <li><span class="step-idx">1</span>Vô Danh Tiểu Tốt</li>
+              <li><span class="step-idx">2</span>Có Chút Tiếng Ở Phố</li>
+              <li><span class="step-idx">3</span>Khách Quen Đường Chủ</li>
+              <li><span class="step-idx">4</span>Nhân Vật Có Số Má</li>
+              <li><span class="step-idx">5</span>Huyền Thoại Cửu Long</li>
+            </ol>
+          </div>
+          <div class="meter-card">
+            <div class="meter-title">
+              <strong>Độ Chú Ý Cảnh Sát / O-Ký</strong>
+              <span class="meter-badge">5 Nấc Tự Sự</span>
+            </div>
+            <ol class="meter-steps">
+              <li><span class="step-idx">1</span>Ngoài Tầm Ngắm</li>
+              <li><span class="step-idx">2</span>Lọt Sổ Ghi Chép</li>
+              <li><span class="step-idx">3</span>Bị Theo Dõi Ngầm</li>
+              <li><span class="step-idx">4</span>Lệnh Mời Uống Trà</li>
+              <li><span class="step-idx">5</span>Hồ Sơ Đỏ Toàn Thành</li>
+            </ol>
+          </div>
+          <div class="meter-card">
+            <div class="meter-title">
+              <strong>Chỗ Đứng Phố Thị</strong>
+              <span class="meter-badge">4 Nấc Tự Sự</span>
+            </div>
+            <ol class="meter-steps">
+              <li><span class="step-idx">1</span>Kẻ Ở Trọ Qua Ngày</li>
+              <li><span class="step-idx">2</span>Có Cửa Làm Ăn</li>
+              <li><span class="step-idx">3</span>Chủ Địa Bàn / Có Thế Lực</li>
+              <li><span class="step-idx">4</span>Tay Chơi Định Luật Hồng Kông</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 KHU VỰC OPEN WORLD -->
+    <section id="khu-vuc">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">02 · Bản Đồ Thế Giới Mở</div>
+          <h2>Sáu Khu Vực Đặc Trưng Hồng Kông 1991</h2>
+          <p class="section-desc">Mỗi quận mang một nhịp thở, màu đèn neon và luật chơi riêng. Bạn tự do di chuyển qua phà Star Ferry, hầm vượt biển hoặc len lỏi trong hẻm Cửu Long.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card district-card">
+            <div class="district-top">
+              <div>
+                <div class="district-en">Mong Kok</div>
+                <h3>Vượng Giác</h3>
+              </div>
+              <span class="tag crimson">Điểm Nóng</span>
+            </div>
+            <p>Rừng biển hiệu đèn neon trên đường Nathan, Phố Cá Vàng, Chợ Quý Bà, sòng mạt chược chui và Trà Lầu Vĩnh Phát mở cửa 24/24.</p>
+            <div class="district-control"><strong>Thế lực:</strong> Địa bàn truyền thống Hồng Hưng Xã, đang bị Đông Liên ngầm chèn ép.</div>
+          </article>
+
+          <article class="card district-card">
+            <div class="district-top">
+              <div>
+                <div class="district-en">Kowloon Walled City</div>
+                <h3>Cửu Long Thành Trại</h3>
+              </div>
+              <span class="tag amber">Vùng Xám</span>
+            </div>
+            <p>Mê cung bê tông không ánh mặt trời, đường ống rỉ nước, phòng khám chui của Bác sĩ Chu Mặc, xưởng mì và trăm ngõ thông nhau trên mái nhà.</p>
+            <div class="district-control"><strong>Thế lực:</strong> Tự trị theo luật ngầm — cảnh sát rất ít khi tự ý tiến sâu.</div>
+          </article>
+
+          <article class="card district-card">
+            <div class="district-top">
+              <div>
+                <div class="district-en">Yau Ma Tei · Tsim Sha Tsui</div>
+                <h3>Du Ma Địa &amp; Tiêm Sa Chủy</h3>
+              </div>
+              <span class="tag jade">Giao Thoa</span>
+            </div>
+            <p>Đồn cảnh sát Du Ma Địa, chợ đêm Miếu Nhai bán máy nhắn tin &amp; băng VHS lậu, bến phà Star Ferry và hộp đêm Phượng Hoàng hào nhoáng.</p>
+            <div class="district-control"><strong>Thế lực:</strong> Tổ Trọng Án O-Ký, mạng lưới tình báo Chị Văn &amp; chợ tin vỉa hè.</div>
+          </article>
+
+          <article class="card district-card">
+            <div class="district-top">
+              <div>
+                <div class="district-en">Central · Lan Kwai Fong</div>
+                <h3>Trung Hoàn &amp; Lan Quế Phường</h3>
+              </div>
+              <span class="tag jade">Tài Chính · ICAC</span>
+            </div>
+            <p>Cao ốc ngân hàng, sàn chứng khoán sôi động từ 9h sáng, quán bar Tây về đêm và tổng hành dinh Ủy ban Chống Tham nhũng ICAC.</p>
+            <div class="district-control"><strong>Thế lực:</strong> Giới tài phiệt, luật sư, ngân hàng và điều tra viên ICAC.</div>
+          </article>
+
+          <article class="card district-card">
+            <div class="district-top">
+              <div>
+                <div class="district-en">Causeway Bay</div>
+                <h3>Vịnh Đồng La</h3>
+              </div>
+              <span class="tag crimson">Đông Liên</span>
+            </div>
+            <p>Khu thương mại sầm uất bên đảo Hồng Kông: thời trang cao cấp, nhà hàng hải sản, rạp chiếu phim đêm và tiệm băng đĩa Cantopop.</p>
+            <div class="district-control"><strong>Thế lực:</strong> Đại bản doanh kinh tế mới của Đông Liên Bang.</div>
+          </article>
+
+          <article class="card district-card">
+            <div class="district-top">
+              <div>
+                <div class="district-en">Victoria Harbour · Kwun Tong</div>
+                <h3>Cảng Victoria &amp; Quan Đường</h3>
+              </div>
+              <span class="tag amber">Hàng Lậu Đêm</span>
+            </div>
+            <p>Kho bãi container lạnh gió, xưởng gia công sáng đèn xuyên đêm và bến tàu hàng — nơi các chuyến tàu cao tốc buôn lậu cập bến sau 1h sáng.</p>
+            <div class="district-control"><strong>Thế lực:</strong> Tuyến giao dịch ngầm &amp; khu vực tuần tra Hải quan / O-Ký.</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 THẾ LỰC & 10 NPC -->
+    <section id="the-luc">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">03 · Nhân Vật Trọng Tâm (Không Spoiler OOC)</div>
+          <h2>Bốn Thế Lực &amp; Mười Gương Mặt Hương Cảng</h2>
+          <p class="section-desc">Mỗi NPC có lịch trình, mục tiêu và kho tri thức riêng (chỉ biết những gì họ thấy, nghe hoặc nhận tin IC). Lọc theo thế lực bên dưới:</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Lọc nhân vật theo thế lực">
+          <button class="filter-btn active" type="button" data-filter="all" aria-selected="true">Tất cả (10)</button>
+          <button class="filter-btn" type="button" data-filter="honghung" aria-selected="false">Hồng Hưng Xã (2)</button>
+          <button class="filter-btn" type="button" data-filter="donglien" aria-selected="false">Đông Liên Bang (2)</button>
+          <button class="filter-btn" type="button" data-filter="police" aria-selected="false">O-Ký &amp; ICAC (2)</button>
+          <button class="filter-btn" type="button" data-filter="street" aria-selected="false">Phố Thị &amp; Thành Trại (4)</button>
+        </div>
+
+        <div class="grid-2" id="npcGrid">
+          <article class="card npc-card" data-faction="honghung">
+            <div class="district-top">
+              <h3>Trần Gia Minh (“Anh Minh Sẹo”)</h3>
+              <span class="tag crimson">Hồng Hưng Xã</span>
+            </div>
+            <div class="npc-meta">34 tuổi · Đường chủ Vượng Giác</div>
+            <p>Mặc sơ mi mở hai cúc cổ dưới áo khoác da tối màu, hay ngậm điếu thuốc chưa châm khi suy nghĩ. Điềm tĩnh, trọng chữ tín và luật giang hồ cũ: không đụng dân lành, nhưng cực lạnh tay với kẻ phản bội.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="honghung">
+            <div class="district-top">
+              <h3>A Kiệt (“Kiệt Cá Vàng”)</h3>
+              <span class="tag crimson">Hồng Hưng Xã</span>
+            </div>
+            <div class="npc-meta">23 tuổi · Đàn em Vượng Giác</div>
+            <p>Tóc chẻ ngôi giữa kiểu tài tử HK 90s, áo khoác denim bạc màu. Lanh lợi, mồm mép lầy lội kiểu phim hài Hồng Kông xưa, rành từng quán mì bò và sòng mạt chược khắp Cửu Long.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="donglien">
+            <div class="district-top">
+              <h3>Quách Chấn Hùng (“Hùng Mắt Lạnh”)</h3>
+              <span class="tag amber">Đông Liên Bang</span>
+            </div>
+            <div class="npc-meta">39 tuổi · Ông trùm Vịnh Đồng La</div>
+            <p>Diện vest Ý, kính gọng vàng mỏng, luôn cầm điện thoại di động cục gạch. Lịch thiệp nhưng thực dụng đến tàn nhẫn; tin rằng giang hồ thời mới thắng nhau bằng bất động sản và dòng tiền.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="donglien">
+            <div class="district-top">
+              <h3>Lâm Tú Văn (“Chị Văn”)</h3>
+              <span class="tag amber">Đông Liên · Độc Lập</span>
+            </div>
+            <div class="npc-meta">28 tuổi · Chủ hộp đêm Phượng Hoàng, Tiêm Sa Chủy</div>
+            <p>Tóc uốn sóng ánh đỏ trầm, váy lụa đen, giọng khàn nhẹ mùi whisky. Sắc sảo và khéo léo, nắm mạng lưới tin tức của nửa giới tài phiệt lẫn giang hồ sau nửa đêm.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="police">
+            <div class="district-top">
+              <h3>Thanh tra Lục Khải Phong</h3>
+              <span class="tag jade">O-Ký · Trọng Án</span>
+            </div>
+            <div class="npc-meta">32 tuổi · Đồn Cảnh Sát Du Ma Địa</div>
+            <p>Áo sơ mi trắng nhàu ống tay xắn cao, mắt thâm vì trực đêm, nghiện cà phê đen không đường. Cộc cằn, đa nghi, sẵn sàng lách quy trình hành chính để bẻ gãy băng đảng lớn.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="police">
+            <div class="district-top">
+              <h3>Thẩm Gia Hân</h3>
+              <span class="tag jade">ICAC · Trung Hoàn</span>
+            </div>
+            <div class="npc-meta">26 tuổi · Điều tra viên Chống Tham Nhũng</div>
+            <p>Blazer xám tro gọn gàng, ánh mắt sắc lạnh, tập hồ sơ luôn kẹp sát nách. Lý trí tuyệt đối, chỉ nói chuyện bằng sổ sách và chứng cứ xác thực.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="street">
+            <div class="district-top">
+              <h3>Bác Ba (“Ba Trà Sữa”)</h3>
+              <span class="tag">Phố Thị</span>
+            </div>
+            <div class="npc-meta">58 tuổi · Chủ Trà Lầu Vĩnh Phát, Vượng Giác</div>
+            <p>Áo ba lỗ cũ, khăn bông vắt vai, pha trà sữa tất lụa bậc thầy. Miệng hay cằn nhằn nhưng bụng cực tốt; giữ luật sắt: bước vào quán thì giang hồ lẫn cảnh sát đều phải cất nắm đấm.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="street">
+            <div class="district-top">
+              <h3>Bác sĩ Chu Mặc</h3>
+              <span class="tag">Thành Trại</span>
+            </div>
+            <div class="npc-meta">35 tuổi · Phòng khám chui Cửu Long Thành Trại</div>
+            <p>Kính tròn trễ mũi, áo blouse ngả màu, tay ám mùi cồn sát trùng và thuốc lá. Cộc lốc, thu tiền mặt sòng phẳng và nổi tiếng với nguyên tắc vá vết thương không hỏi tên.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="street">
+            <div class="district-top">
+              <h3>Tô Mỹ Linh</h3>
+              <span class="tag">Phòng Trà · Báo Đêm</span>
+            </div>
+            <div class="npc-meta">25 tuổi · Ca sĩ phòng trà / Cộng tác viên báo đêm</div>
+            <p>Vẻ đẹp u buồn điện ảnh kiểu phim Vương Gia Vệ, hay mặc áo khoác trench coat rộng quá khổ lúc tan ca 1 giờ sáng kèm chiếc máy ảnh phim 35mm nhỏ.</p>
+          </article>
+
+          <article class="card npc-card" data-faction="street">
+            <div class="district-top">
+              <h3>A Béo (“Béo Pager”)</h3>
+              <span class="tag">Chợ Miếu Nhai</span>
+            </div>
+            <div class="npc-meta">29 tuổi · Chủ tiệm sửa điện tử &amp; bán máy nhắn tin</div>
+            <p>Áo sơ mi hoa hòe, bật nhạc Trương Học Hữu ầm ĩ cả góc phố. Hài hước, mê tiền nhưng giữ đạo nghề — “đài phát thanh sống” của cả Cửu Long.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HƯỚNG DẪN CHƠI & XEM TRƯỚC HTML AI STUDIO -->
+    <section id="huong-dan">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">04 · Giao Diện Thông Báo Hệ Thống &amp; Bảng Lệnh</div>
+          <h2>Xem Trước HTML System Toast Trên Google AI Studio</h2>
+          <p class="section-desc">Khi đạt cột mốc lớn, nhận tín hiệu Pager hoặc lọt tầm ngắm O-Ký, AI sẽ tự động bật thẻ thông báo thuần HTML+CSS (0% JavaScript) ngay trong khung chat Google AI Studio:</p>
+        </div>
+
+        <div class="preview-shell">
+          <div class="preview-tabs" role="tablist" aria-label="Chọn mẫu thông báo hệ thống">
+            <button class="filter-btn active" type="button" data-preview="pager" aria-selected="true">Tín Hiệu Pager</button>
+            <button class="filter-btn" type="button" data-preview="triad" aria-selected="false">Biến Động Giang Hồ</button>
+            <button class="filter-btn" type="button" data-preview="police" aria-selected="false">Cảnh Báo O-Ký / ICAC</button>
+          </div>
+
+          <div class="preview-pane" id="preview-pager">
+            <div class="hk-toast jade-accent">
+              <div class="hk-toast-top">
+                <span class="hk-toast-tag">THÔNG BÁO HỆ THỐNG · TÍN HIỆU PAGER</span>
+                <span class="hk-toast-pill">Vượng Giác · 22:18</span>
+              </div>
+              <div class="hk-toast-title">Máy Nhắn Tin Vừa Nháy Đèn Xanh Lục</div>
+              <p class="hk-toast-body">Một dãy số lạ vừa đẩy qua tổng đài: “Gặp ở ngõ sau tiệm mì Vĩnh Phát trong 15 phút. Đừng mang theo đuôi.” — Đêm mưa Cửu Long vừa chính thức bắt đầu.</p>
+              <div class="hk-toast-foot"><span>Giang Hồ: Nấc 1/5 · O-Ký: Nấc 1/5</span><span>Gõ /pager hoặc /map để xem chi tiết</span></div>
+            </div>
+          </div>
+
+          <div class="preview-pane" id="preview-triad" hidden>
+            <div class="hk-toast">
+              <div class="hk-toast-top">
+                <span class="hk-toast-tag">THÔNG BÁO HỆ THỐNG · BIẾN ĐỘNG GIANG HỒ</span>
+                <span class="hk-toast-pill">Giang Hồ: Nấc 2/5</span>
+              </div>
+              <div class="hk-toast-title">Cái Tên Của Bạn Bắt Đầu Được Nhắc Ở Phố Cá Vàng</div>
+              <p class="hk-toast-body">Sau pha xử lý gọn ghẽ ngoài sòng mạt chược tối qua, A Kiệt đã kể lại chuyện của bạn bên bàn trà của Anh Minh Sẹo. Mấy tiệm quanh ngã tư bắt đầu liếc nhìn bạn bằng ánh mắt khác.</p>
+              <div class="hk-toast-foot"><span>Thanh Danh: Có Chút Tiếng Ở Phố</span><span>Gõ /factions để xem phản ứng 4 thế lực</span></div>
+            </div>
+          </div>
+
+          <div class="preview-pane" id="preview-police" hidden>
+            <div class="hk-toast amber-accent">
+              <div class="hk-toast-top">
+                <span class="hk-toast-tag">THÔNG BÁO HỆ THỐNG · CẢNH BÁO O-KÝ</span>
+                <span class="hk-toast-pill">O-Ký: Nấc 2/5</span>
+              </div>
+              <div class="hk-toast-title">Đồn Du Ma Địa Vừa Mở Một Dòng Ghi Chú Mới</div>
+              <p class="hk-toast-body">Thanh tra Lục Khải Phong vừa khoanh tròn tấm ảnh chụp mờ ở bến Quan Đường lúc 2 giờ sáng. Chưa có lệnh triệu tập — nhưng từ tối nay, bạn nên để ý mấy chiếc xe đậu lâu bên kia đường.</p>
+              <div class="hk-toast-foot"><span>O-Ký: Lọt Sổ Ghi Chép</span><span>Gõ /news để xem báo sáng &amp; tin đồn</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Lệnh người chơi</th>
+                <th>Tác dụng trong Google AI Studio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><code>/status</code></td><td>Mở bảng HTML Hồ sơ nhân vật, 3 thanh tiến trình tự sự, sở trường &amp; tài sản/vật chứng</td></tr>
+              <tr><td><code>/factions</code></td><td>Mở Sổ 4 Thế Lực chia Tab CSS kèm mục từng NPC <strong>đã biết gì (IC)</strong></td></tr>
+              <tr><td><code>/map</code></td><td>Mở Sơ đồ 6 Khu Vực Hồng Kông 1991, vị trí hiện tại &amp; điểm nóng thế lực</td></tr>
+              <tr><td><code>/pager</code></td><td>Mở màn hình Máy Nhắn Tin cổ điển xem mật báo, số tổng đài &amp; lịch hẹn</td></tr>
+              <tr><td><code>/news</code></td><td>Mở “Nhật Báo Đêm Hương Cảng” đối chiếu tin mặt báo với tin đồn vỉa hè Miếu Nhai</td></tr>
+              <tr><td><code>/tone cân bằng | giang hồ | đời thường | điện ảnh | hài bụi</code></td><td>Đổi màu sắc &amp; nhịp phim bất kỳ lúc nào</td></tr>
+              <tr><td><code>/length 1 | 2 | 3</code></td><td>Chỉnh độ dài lượt truyện (1: Gọn sắc · 2: Chuẩn · 3: Đại cảnh đông NPC)</td></tr>
+              <tr><td><code>/tua [thời gian/địa điểm]</code></td><td>Tua nhanh thời gian (vd: <code>/tua 2 giờ sáng ở bến Quan Đường</code>)</td></tr>
+              <tr><td><code>/nsfw on | nhẹ | trung | nặng | off</code></td><td>Bật/tắt cảnh thân mật (mặc định <strong>TẮT</strong>, tôn trọng tuyệt đối)</td></tr>
+              <tr><td><code>(OOC: ...)</code></td><td>Nhắn riêng cho Người Dẫn Truyện ngoài mạch truyện (NPC không biết)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TẠO HỒ SƠ SANDBOX & SYSTEM INSTRUCTIONS -->
+    <section id="tao-ho-so">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">05 · Khởi Tạo Phiên Chơi Google AI Studio</div>
+          <h2>Dán System Instructions &amp; Tạo Hồ Sơ Sandbox</h2>
+          <p class="section-desc">Bước 1: Dán file <code>ai-studio-all-in-one.md</code> vào ô <strong>System Instructions</strong> trên Google AI Studio. Bước 2: Dùng trình tạo bên dưới để copy mẫu Hồ Sơ Nhân Vật gửi làm tin nhắn đầu tiên.</p>
+        </div>
+
+        <div class="system-banner">
+          <div>
+            <strong style="font-size: 16px; color: #fff; display: block; margin-bottom: 4px;">File System Instructions: <code>ai-studio-all-in-one.md</code></strong>
+            <span style="font-size: 14px; color: var(--ink-muted);">Nằm cùng thư mục với trang web này. Bạn có thể bấm nút bên cạnh để copy trực tiếp (khi chạy qua web/GitHub Pages) hoặc mở file để copy toàn bộ.</span>
+          </div>
+          <div class="cta-row">
+            <button class="btn btn-jade" type="button" id="copySystemBtn">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy System Instructions
+            </button>
+            <a class="btn btn-secondary" href="./ai-studio-all-in-one.md" target="_blank" rel="noopener">Mở file .md</a>
+          </div>
+        </div>
+
+        <div class="filter-bar" aria-label="Chọn nhanh nguyên mẫu nhân vật">
+          <button class="filter-btn active" type="button" data-preset="default">Trần Gia Bảo (Mặc định)</button>
+          <button class="filter-btn" type="button" data-preset="undercover">Cảnh Sát Chìm</button>
+          <button class="filter-btn" type="button" data-preset="triad">Tiểu Đệ Hồng Hưng</button>
+          <button class="filter-btn" type="button" data-preset="vendor">Chủ Sạp Trà Đêm</button>
+          <button class="filter-btn" type="button" data-preset="reporter">Phóng Viên Báo Đêm</button>
+        </div>
+
+        <div class="builder-grid">
+          <div class="card">
+            <div class="form-group">
+              <label for="cName">Tên nhân vật &amp; Biệt danh</label>
+              <input type="text" id="cName" value="Trần Gia Bảo / &quot;Bảo Nhanh Tay&quot;">
+            </div>
+            <div class="grid-2" style="gap: 12px;">
+              <div class="form-group">
+                <label for="cAge">Tuổi &amp; Giới tính</label>
+                <input type="text" id="cAge" value="24 tuổi · Nam">
+              </div>
+              <div class="form-group">
+                <label for="cDistrict">Khu vực khởi đầu</label>
+                <select id="cDistrict">
+                  <option value="Vượng Giác (Mong Kok)">Vượng Giác (Mong Kok)</option>
+                  <option value="Cửu Long Thành Trại">Cửu Long Thành Trại</option>
+                  <option value="Du Ma Địa &amp; Tiêm Sa Chủy">Du Ma Địa &amp; Tiêm Sa Chủy</option>
+                  <option value="Trung Hoàn &amp; Lan Quế Phường">Trung Hoàn &amp; Lan Quế Phường</option>
+                  <option value="Vịnh Đồng La (Causeway Bay)">Vịnh Đồng La (Causeway Bay)</option>
+                  <option value="Cảng Victoria &amp; Bến Hàng Quan Đường">Cảng Victoria &amp; Quan Đường</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cRole">Xuất thân &amp; Nghề nghiệp bề ngoài</label>
+              <input type="text" id="cRole" value="Dân giao hàng kiêm chạy việc vặt tự do ở rìa Vượng Giác">
+            </div>
+            <div class="form-group">
+              <label for="cLook">Ngoại hình &amp; Phong cách 90s</label>
+              <input type="text" id="cLook" value="Áo khoác denim cũ, quần jeans bạc màu, luôn kẹp chiếc máy nhắn tin cũ bên hông">
+            </div>
+            <div class="form-group">
+              <label for="cSkills">Tính cách &amp; 2–3 sở trường thực tế</label>
+              <input type="text" id="cSkills" value="Lanh lợi, mồm mép lầy lội; rành đường hẻm Cửu Long, lái xe máy lụa, biết sửa đồ điện tử lặt vặt">
+            </div>
+            <div class="form-group">
+              <label for="cGoal">Mục tiêu trước mắt</label>
+              <input type="text" id="cGoal" value="Kiếm đủ tiền trả 2 tháng nợ phòng trọ và tìm một cửa làm ăn tử tế">
+            </div>
+            <div class="form-group" style="margin-bottom: 0;">
+              <label for="cSecret">Bí mật ẩn (OOC — NPC tuyệt đối không tự biết)</label>
+              <input type="text" id="cSecret" value="Tình cờ giữ một chiếc chìa khóa tủ gửi đồ ở bến phà Star Ferry mà không rõ chủ nhân là ai">
+            </div>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom: 10px;">Mẫu Gửi Turn 0 (Tự Động Cập Nhật)</h3>
+            <pre class="prompt-box" id="profileOutput"></pre>
+            <button class="btn btn-primary" type="button" id="copyProfileBtn" style="width: 100%;">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+              Copy Hồ Sơ Nhân Vật
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BỘ PROMPT CHUYỂN SINH -->
+    <section id="chuyen-sinh">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">06 · Di Trú Phòng Chat Dài (50–100+ Lượt)</div>
+          <h2>Bộ Prompt Chuyển Sinh 2 Phần</h2>
+          <p class="section-desc">Giữ nguyên 100% 3 thanh tự sự, tài sản, hộp thư Pager, quan hệ 4 thế lực và Tường Lửa Nhận Thức của cả 10 NPC khi mở phòng chat mới trên Google AI Studio.</p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3 style="margin-bottom: 8px;">Phần 1 — Dán Cuối Phòng Chat Cũ</h3>
+            <p style="margin-bottom: 12px;">Xuất bản Hồ Sơ Di Trú 10 mục bằng văn bản thuần (không XML/HTML) để bạn kiểm tra và lưu giữ.</p>
+            <pre class="prompt-box" id="migratePart1">(OOC: LỆNH CHUYỂN SINH PHÒNG CHAT — TỔNG KẾT TOÀN BỘ HỒ SƠ HƯƠNG CẢNG DẠ KHÚC 1991)
+
+Hãy DỪNG CÂU CHUYỆN NGAY TẠI ĐÂY.
+- KHÔNG đẩy cốt truyện thêm, KHÔNG viết tiếp cảnh hay lời thoại mới.
+- KHÔNG dùng bất kỳ thẻ XML hay HTML nào trong bản tổng kết này (chỉ dùng văn bản thuần có đề mục và gạch đầu dòng rõ ràng để tôi dễ đọc và sửa tay nếu cần).
+- TUYỆT ĐỐI KHÔNG tóm tắt qua loa và KHÔNG bịa chi tiết chưa từng xảy ra. Chỗ nào không nhớ chắc chắn, ghi thẳng: [Chưa rõ - cần người chơi bổ sung].
+
+Hãy xuất bản HỒ SƠ DI TRÚ đầy đủ, sắc nét theo đúng 10 MỤC sau:
+I. MỐC THỜI GIAN &amp; VỊ TRÍ HIỆN TẠI TẠI HỒNG KÔNG 1991 (Turn, Ngày/Giờ, Thời tiết, Quận/Địa điểm)
+II. HỒ SƠ NHÂN VẬT USER, TÀI SẢN &amp; ĐỊA BÀN (Xuất thân, Bí mật OOC, Vật chứng, Tiền HKD/Nợ/Tài sản, Sở trường đã lộ)
+III. BA THANH TIẾN TRÌNH TỰ SỰ (Thanh Danh Giang Hồ 1–5 · Độ Chú Ý O-Ký 1–5 · Chỗ Đứng Phố Thị 1–4 + lý do)
+IV. BẢN ĐỒ QUAN HỆ 4 THẾ LỰC &amp; TƯỜNG LỬA NHẬN THỨC 10 NPC (Với từng NPC đã gặp: Thái độ, Ký ức chung, ĐIỀU ĐÃ BIẾT kèm nguồn IC, ĐIỀU TUYỆT ĐỐI CHƯA BIẾT)
+V. BIÊN NIÊN SỬ HƯƠNG CẢNG THEO CHẶNG (Từ Turn 1 tới hiện tại, hậu quả dài hạn)
+VI. HỘP THƯ MÁY NHẮN TIN (PAGER) &amp; SỐ LIÊN LẠC QUAN TRỌNG
+VII. NHẬT BÁO ĐÊM &amp; TIN ĐỒN VỈA HÈ (Sự thật vs Tam sao thất bản)
+VIII. ÂM MƯU, GIAO KÈO &amp; MỐI ĐE DỌA ĐANG TREO
+IX. KHUNG HÌNH ĐÓNG BĂNG CỦA CẢNH HIỆN TẠI (Bối cảnh vật lý, Ai có mặt, 2–4 câu hành động/thoại cuối cùng)
+X. GHI CHÚ VĂN PHONG &amp; THỎA THUẬN OOC (/tone, /length, /nsfw, lưu ý riêng)</pre>
+            <button class="btn btn-secondary" type="button" data-copy-target="migratePart1" style="width: 100%;">Copy Phần 1 (Xuất Hồ Sơ)</button>
+          </div>
+
+          <div class="card">
+            <h3 style="margin-bottom: 8px;">Phần 2 — Dán Đầu Phòng Chat Mới</h3>
+            <p style="margin-bottom: 12px;">Nạp nguyên vẹn Hồ Sơ 10 mục vừa xuất vào phòng chat mới (đã dán System Instructions) để chơi tiếp ngay.</p>
+            <pre class="prompt-box" id="migratePart2">(OOC: NẠP HỒ SƠ CHUYỂN SINH — TIẾP TỤC PHIÊN CHƠI HƯƠNG CẢNG DẠ KHÚC 1991 TỪ PHÒNG CHAT CŨ)
+
+Dưới đây là toàn bộ HỒ SƠ DI TRÚ 10 mục từ phòng chat trước. Hãy thực hiện đúng 5 yêu cầu:
+1. Ghi nhận toàn bộ thông tin bên dưới là CHÂN LÝ TUYỆT ĐỐI (canon) — cấm tự sửa, cấm xóa sự kiện cũ và cấm nhảy cóc nấc tiến trình.
+2. Tuân thủ tuyệt đối Tường Lửa Nhận Thức (&lt;knowledge_control&gt;) theo Mục IV: NPC chỉ biết phần ĐÃ BIẾT, tuyệt đối không biết phần CHƯA BIẾT (đặc biệt giữ kín mọi bí mật OOC của nhân vật tôi).
+3. Giữ nguyên chất phim Hồng Kông 1991, giới hạn công nghệ thập niên 90 và mọi quy tắc nhập vai (100% thuần roleplay không RPG, cấm cướp thoại, cấm hỏi chọn A/B cuối lượt).
+4. Khôi phục chính xác 100% 3 thanh tiến trình, quan hệ 4 thế lực, Pager và tin đồn vào khối &lt;story_state&gt; cuối lượt.
+5. Tóm tắt nối nhịp thật gọn trong 2–3 câu ngay tại KHUNG HÌNH ĐÓNG BĂNG (Mục IX), rồi tiếp tục câu chuyện tự nhiên ngay từ khoảnh khắc đó.
+
+--- BẮT ĐẦU HỒ SƠ DI TRÚ HƯƠNG CẢNG DẠ KHÚC 1991 ---
+
+[Dán toàn bộ Hồ Sơ 10 mục từ phòng chat cũ vào đây]
+
+--- KẾT THÚC HỒ SƠ DI TRÚ HƯƠNG CẢNG DẠ KHÚC 1991 ---</pre>
+            <button class="btn btn-primary" type="button" data-copy-target="migratePart2" style="width: 100%;">Copy Phần 2 (Nạp Phòng Mới)</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p style="margin: 0 0 6px; color: var(--ink-muted);"><strong>Hương Cảng Dạ Khúc 1991 — Cửu Long Đèn Đỏ</strong></p>
+      <p style="margin: 0;">Thế giới mở thuần tự sự dành cho Google AI Studio · Thiết kế Neon Noir HK 90s.</p>
+    </div>
+  </footer>
+
+  <div class="copy-toast" id="copyToast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      const toast = document.getElementById('copyToast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+      }
+
+      async function copyText(text, okMsg) {
+        try {
+          await navigator.clipboard.writeText(text);
+          showToast(okMsg);
+        } catch {
+          const ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          document.execCommand('copy');
+          document.body.removeChild(ta);
+          showToast(okMsg);
+        }
+      }
+
+      // Mobile nav toggle
+      const navToggle = document.getElementById('navToggle');
+      const mainNav = document.getElementById('mainNav');
+      navToggle.addEventListener('click', () => {
+        const isOpen = mainNav.classList.toggle('open');
+        navToggle.setAttribute('aria-expanded', String(isOpen));
+      });
+      mainNav.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          mainNav.classList.remove('open');
+          navToggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+
+      // Faction filter
+      const filterBtns = document.querySelectorAll('[data-filter]');
+      const npcCards = document.querySelectorAll('.npc-card');
+      filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const target = btn.getAttribute('data-filter');
+          filterBtns.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          npcCards.forEach(card => {
+            const match = target === 'all' || card.getAttribute('data-faction') === target;
+            card.hidden = !match;
+          });
+        });
+      });
+
+      // AI Studio HTML Toast Preview Tabs
+      const previewBtns = document.querySelectorAll('[data-preview]');
+      const previewPanes = document.querySelectorAll('.preview-pane');
+      previewBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const key = btn.getAttribute('data-preview');
+          previewBtns.forEach(b => {
+            const active = b === btn;
+            b.classList.toggle('active', active);
+            b.setAttribute('aria-selected', String(active));
+          });
+          previewPanes.forEach(pane => {
+            pane.hidden = pane.id !== 'preview-' + key;
+          });
+        });
+      });
+
+      // Sandbox Character Builder
+      const presets = {
+        default: {
+          name: 'Trần Gia Bảo / "Bảo Nhanh Tay"',
+          age: '24 tuổi · Nam',
+          district: 'Vượng Giác (Mong Kok)',
+          role: 'Dân giao hàng kiêm chạy việc vặt tự do ở rìa Vượng Giác',
+          look: 'Áo khoác denim cũ, quần jeans bạc màu, luôn kẹp chiếc máy nhắn tin cũ bên hông',
+          skills: 'Lanh lợi, mồm mép lầy lội; rành đường hẻm Cửu Long, lái xe máy lụa, biết sửa đồ điện tử lặt vặt',
+          goal: 'Kiếm đủ tiền trả 2 tháng nợ phòng trọ và tìm một cửa làm ăn tử tế',
+          secret: 'Tình cờ giữ một chiếc chìa khóa tủ gửi đồ ở bến phà Star Ferry mà không rõ chủ nhân là ai'
+        },
+        undercover: {
+          name: 'Lương Chí Vĩ / "Vĩ Điên"',
+          age: '26 tuổi · Nam',
+          district: 'Vượng Giác (Mong Kok)',
+          role: 'Đàn em mới xin chân trông sòng mạt chược ở Vượng Giác',
+          look: 'Áo sơ mi họa tiết mở cúc, kính râm gọng tròn, ánh mắt sắc nhưng cố tỏ ra bất cần',
+          skills: 'Quan sát nhạy bén, đánh đấm thực chiến, ứng biến nhanh dưới áp lực cao',
+          goal: 'Tạo lòng tin với Hồng Hưng để lần ra đầu mối hàng lậu ở bến Quan Đường',
+          secret: 'Thực chất là cảnh sát chìm do Thanh tra Lục Khải Phong cài vào, liên lạc qua mã Pager riêng'
+        },
+        triad: {
+          name: 'Hà Tuấn Kiệt / "Kiệt Nhỏ"',
+          age: '22 tuổi · Nam',
+          district: 'Vịnh Đồng La (Causeway Bay)',
+          role: 'Tiểu đệ mới vào nghề, muốn tự tạo số má giữa Hồng Hưng và Đông Liên',
+          look: 'Áo khoác da đen cũ, đi giày thể thao trắng, giọng Quảng Đông nhanh và liều',
+          skills: 'Nói chuyện có duyên, thuộc nằm lòng luật vỉa hè, gan lì không ngại đụng độ',
+          goal: 'Leo từ chân chạy việc lên làm người có tiếng nói ở một con phố',
+          secret: 'Anh trai từng bị một băng đảng giấu mặt gài bẫy đi tù oan hai năm trước'
+        },
+        vendor: {
+          name: 'Lâm Tiểu Mai',
+          age: '25 tuổi · Nữ',
+          district: 'Du Ma Địa & Tiêm Sa Chủy',
+          role: 'Chủ sạp mì đêm & trà sữa tự pha gần Chợ Đêm Miếu Nhai',
+          look: 'Tóc cột đuôi ngựa gọn, áo len mỏng khoác ngoài tạp dề, nụ cười duyên nhưng ánh mắt rất tỉnh',
+          skills: 'Nấu ăn cực ngon, tính sổ tiền nhanh, nghe lỏm và nhớ mặt khách cực chuẩn',
+          goal: 'Tích góp đủ vốn thuê một mặt bằng nhỏ mở trà lầu riêng trước năm 1997',
+          secret: 'Thường xuyên giấu giúp vài món đồ nhỏ cho khách quen trong Thành Trại để đổi lấy tin mật'
+        },
+        reporter: {
+          name: 'Phương Gia Kỳ',
+          age: '27 tuổi · Nữ',
+          district: 'Trung Hoàn & Lan Quế Phường',
+          role: 'Phóng viên mục tin đêm của tờ báo địa phương',
+          look: 'Áo blazer rộng kiểu 90s, luôn đeo máy ảnh phim 35mm và sổ tay kẹp bút bi',
+          skills: 'Chụp ảnh lén cực nét, nói tốt cả tiếng Quảng lẫn tiếng Anh, biết cách moi tin từ người lạ',
+          goal: 'Viết một phóng sự điều tra chấn động về dòng tiền bất động sản từ Cửu Long sang Trung Hoàn',
+          secret: 'Đang giữ một cuộn phim 35mm chưa tráng chụp cảnh giao dịch ở bến Quan Đường tuần trước'
+        }
+      };
+
+      const fields = {
+        name: document.getElementById('cName'),
+        age: document.getElementById('cAge'),
+        district: document.getElementById('cDistrict'),
+        role: document.getElementById('cRole'),
+        look: document.getElementById('cLook'),
+        skills: document.getElementById('cSkills'),
+        goal: document.getElementById('cGoal'),
+        secret: document.getElementById('cSecret')
+      };
+      const profileOutput = document.getElementById('profileOutput');
+
+      function renderProfile() {
+        profileOutput.textContent =
+`[HỒ SƠ NHÂN VẬT HƯƠNG CẢNG 1991 — BẮT ĐẦU GAME]
+- Tên nhân vật & Biệt danh: ${fields.name.value.trim()}
+- Tuổi & Giới tính: ${fields.age.value.trim()}
+- Xuất thân & Nghề nghiệp bề ngoài: ${fields.role.value.trim()}
+- Khu vực khởi đầu: ${fields.district.value}
+- Ngoại hình & Phong cách ăn mặc 90s: ${fields.look.value.trim()}
+- Tính cách & 2–3 sở trường thực tế: ${fields.skills.value.trim()}
+- Mục tiêu trước mắt: ${fields.goal.value.trim()}
+- Bí mật ẩn (OOC — NPC sẽ không tự biết): ${fields.secret.value.trim()}`;
+      }
+
+      Object.values(fields).forEach(el => el.addEventListener('input', renderProfile));
+      fields.district.addEventListener('change', renderProfile);
+
+      const presetBtns = document.querySelectorAll('[data-preset]');
+      presetBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const p = presets[btn.getAttribute('data-preset')];
+          if (!p) return;
+          presetBtns.forEach(b => b.classList.toggle('active', b === btn));
+          fields.name.value = p.name;
+          fields.age.value = p.age;
+          fields.district.value = p.district;
+          fields.role.value = p.role;
+          fields.look.value = p.look;
+          fields.skills.value = p.skills;
+          fields.goal.value = p.goal;
+          fields.secret.value = p.secret;
+          renderProfile();
+        });
+      });
+
+      renderProfile();
+
+      document.getElementById('copyProfileBtn').addEventListener('click', () => {
+        copyText(profileOutput.textContent, 'Đã copy Hồ Sơ Nhân Vật — dán vào tin nhắn đầu tiên nhé!');
+      });
+
+      document.querySelectorAll('[data-copy-target]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const el = document.getElementById(btn.getAttribute('data-copy-target'));
+          if (el) copyText(el.textContent, 'Đã copy Prompt Chuyển Sinh!');
+        });
+      });
+
+      document.getElementById('copySystemBtn').addEventListener('click', async () => {
+        try {
+          const res = await fetch('./ai-studio-all-in-one.md');
+          if (!res.ok) throw new Error('fetch failed');
+          const md = await res.text();
+          await copyText(md, 'Đã copy toàn bộ System Instructions (ai-studio-all-in-one.md)!');
+        } catch {
+          showToast('Đang mở qua file:// — hãy bấm nút "Mở file .md" kế bên để copy toàn bộ nhé!');
+        }
+      });
+    })();
+  </script>
+</body>
+</html>
